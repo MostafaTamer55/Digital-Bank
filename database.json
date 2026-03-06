@@ -1,0 +1,36 @@
+[
+    {
+        "User_info": [
+            {
+                "username": "user1",
+                "password": "password123",
+                "balance": 500.0
+            },
+            {
+                "username": "user2",
+                "password": "password453",
+                "balance": 300.0
+            },
+            {
+                "username": "mostafa",
+                "password": "454545",
+                "balance": 300.0
+            },
+            {
+                "username": "ayman",
+                "password": "789456",
+                "balance": 500.0
+            },
+            {
+                "username": "khaled",
+                "password": "123456789",
+                "balance": 1500.0
+            },
+            {
+                "username": "sayed",
+                "password": "12345",
+                "balance": 3800.0
+            }
+        ]
+    }
+]
